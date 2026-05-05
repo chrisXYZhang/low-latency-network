@@ -73,4 +73,3 @@
 ## Todo:
 
 1. UDP customized client
-2. Eventloop's event queue has a mutex which should be replaced
